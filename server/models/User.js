@@ -1,10 +1,9 @@
 const mongoose = require("mongoose");
-
-const userSchema = new mongoose.Schema(
+const userSchema = new mongoose.Schema( 
   {
     name: {
-      type: String,
-      required: true,
+      type: String, 
+      required: true, 
       trim: true,
     },
     email: {
@@ -23,8 +22,11 @@ const userSchema = new mongoose.Schema(
       enum: ["user", "admin"],
       default: "user",
     },
+    profilePicture: {
+      type: String,
+      default: "",
+    },
   },
   { timestamps: true }
 );
-
 module.exports = mongoose.model("User", userSchema);

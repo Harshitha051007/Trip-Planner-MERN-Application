@@ -9,7 +9,7 @@ const activitySchema = new mongoose.Schema(
     },
     activityName: {
       type: String,
-      required: true,
+      required: true,  
       trim: true,
     },
     activityDate: {

@@ -1,5 +1,4 @@
 const mongoose = require("mongoose");
-
 const tripSchema = new mongoose.Schema(
   {
     userId: {
@@ -36,5 +35,4 @@ const tripSchema = new mongoose.Schema(
   },
   { timestamps: true }
 );
-
 module.exports = mongoose.model("Trip", tripSchema);
